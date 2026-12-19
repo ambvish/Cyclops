@@ -51,9 +51,9 @@ Along the way Cyclops:
 </p>
 
 <p align="center">
-  <img src="docs/images/field.jpg" alt="Test field" width="30%">
-  <img src="docs/images/cybot_top.jpg" alt="Top view" width="30%">
-  <img src="docs/images/cybot_arduino.jpg" alt="Arduino parking lights" width="30%">
+  <img src="docs/images/field.jpg" alt="Test field" width="44.8%">
+  <img src="docs/images/cybot_top.jpg" alt="Top view" width="25.2%">
+  <img src="docs/images/cybot_arduino.jpg" alt="Arduino parking lights" width="25.2%">
 </p>
 
 ## System design
