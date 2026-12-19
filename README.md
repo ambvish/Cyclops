@@ -177,18 +177,6 @@ The robot replies with one line per message:
 | `H kind mask x y heading` | Hazard: `HOLE`, `EDGE` or `BUMP` |
 | `I text` | Status, such as `READY`, `PARKED` or `BOUNDARY STOP` |
 
-## Team Cyclops
-
-<!-- To add a team photo, put it at docs/images/team.jpg and remove the arrows around the next line -->
-<!-- <p align="center"><img src="docs/images/team.jpg" alt="Team Cyclops" width="70%"></p> -->
-
-| Member | Focus |
-|---|---|
-| Adarsh Balaji | IR and PING scanning, BNO055 IMU, Arduino lights |
-| Vishnuteja Ambati | Python GUI and live map, WiFi link, driving and parking |
-| Yug Patel | ADC and IR calibration, PWM servo control |
-| Rohit Myakala | Object detection, parking bays, servo calibration |
-| Ananya Joshi | Cliff sensors, hole and boundary handling, sounds |
 
 ## Acknowledgments
 
