@@ -1,0 +1,17 @@
+# CCS build output
+Debug/
+Release/
+.settings/
+.metadata/
+.launches/
+*.out
+*.map
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
