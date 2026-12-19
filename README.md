@@ -193,3 +193,7 @@ The robot replies with one line per message:
 ## Acknowledgments
 
 Built for **CprE 288: Embedded Systems I** at Iowa State University. The low-level drivers `lcd.c`, `open_interface.c`, `Timer.c`, `button.c` and the startup file were provided by the course staff and keep their original author notes.
+
+## License
+
+Copyright © 2026 Team Cyclops. All rights reserved. This code is shared to view only. Please do not copy or reuse it without permission.
