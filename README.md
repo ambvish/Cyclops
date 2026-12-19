@@ -17,7 +17,7 @@
 
 <p align="center">
   <img src="docs/images/cybot.jpg" alt="Cyclops robot" width="48%">
-  <img src="docs/images/gui_parked.jpg" alt="Live map after a run" width="27%">
+  <img src="docs/images/gui_run.png" alt="Live map after a run" width="44%">
 </p>
 
 ---
