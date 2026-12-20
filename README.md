@@ -16,8 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/cybot.jpg" alt="Cyclops robot" width="48%">
-  <img src="docs/images/gui_run.png" alt="Live map after a run" width="44%">
+  <img src="docs/images/overview.svg" alt="Cyclops on the test floor beside the live map showing its route to Bay 1" width="96%">
 </p>
 
 ---
