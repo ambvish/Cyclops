@@ -46,15 +46,20 @@ Along the way Cyclops:
 
 ## Demo
 
-<p align="center">
-  <img src="docs/images/gui.png" alt="Cyclops GUI" width="80%">
-</p>
+### Test field and live map
 
 <p align="center">
-  <img src="docs/images/field.jpg" alt="Test field" width="44.8%">
-  <img src="docs/images/cybot_top.jpg" alt="Top view" width="25.2%">
-  <img src="docs/images/cybot_arduino.jpg" alt="Arduino parking lights" width="25.2%">
+  <img src="docs/images/field.jpg" alt="Cyclops at the start of the test course with PVC obstacles and a taped boundary" width="50%">
+  <img src="docs/images/gui.png" alt="Operator map showing the route from the supply station to Bay 2" width="45.4%">
 </p>
+
+### Sensor turret and parking lights
+
+<p align="center">
+  <img src="docs/images/hardware.svg" alt="Top view of Cyclops with the sensor turret at the front, beside a close-up of the Arduino Uno and its red and green LEDs" width="96%">
+</p>
+
+The [front turret](docs/images/cybot_top.jpg) scans for obstacles with infrared and ultrasonic sensors. The [Arduino](docs/images/cybot_arduino.jpg) flashes the red LED while Cyclops moves and keeps the green LED on when parked.
 
 ## System design
 
